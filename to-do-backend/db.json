@@ -1,0 +1,10 @@
+{
+  "todos": [
+    {
+      "task": "Walk the Dog",
+      "completed": false,
+      "id": "ylF43xiZU_M"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
