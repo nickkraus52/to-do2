@@ -2,8 +2,13 @@
   "todos": [
     {
       "task": "Walk the Dog",
-      "completed": false,
+      "completed": true,
       "id": "ylF43xiZU_M"
+    },
+    {
+      "task": "Get groceries",
+      "completed": true,
+      "id": "agX0e_eYFtk"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
